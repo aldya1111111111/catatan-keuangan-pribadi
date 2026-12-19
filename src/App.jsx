@@ -1,4 +1,11 @@
 import './App.css';
+import Summary from './components/Summary';
+
+// di dalam return, tepat setelah </header>:
+<section className="kartu">
+  <h2>Ringkasan</h2>
+  <Summary transactions={transactions} />
+</section>
 
 function App() {
   return (
